@@ -1,25 +1,25 @@
 class ClaudebarBeta < Formula
   desc "Powerline-style statusline for Claude Code, with TUI configurator and themes"
   homepage "https://micschr0.github.io/claudebar"
-  version "2026.11.22-beta.2"
+  version "2026.11.29-beta.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/micschr0/claudebar/releases/download/2026.11.22-beta.2/claudebar-aarch64-apple-darwin.tar.gz"
-      sha256 "0111e65f44d88f2e865d4dfc9b8367ba655a6ee90b79b5840028dfe214ef4d19"
+      url "https://github.com/micschr0/claudebar/releases/download/2026.11.29-beta.1/claudebar-aarch64-apple-darwin.tar.gz"
+      sha256 "b3806167d07b94a68c5f94e8d005f019fb918710cc75ae5b13d9169a73d1a2a9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/micschr0/claudebar/releases/download/2026.11.22-beta.2/claudebar-x86_64-apple-darwin.tar.gz"
-      sha256 "fc73f139ed10e7eca014937c083ee3c44917ad7995e8a5ff3973ac247f823d05"
+      url "https://github.com/micschr0/claudebar/releases/download/2026.11.29-beta.1/claudebar-x86_64-apple-darwin.tar.gz"
+      sha256 "6b6c926ccc0fac753d0839c5aa10b18abd4f656f618b8c1e2293f7eb7bf6bf55"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/micschr0/claudebar/releases/download/2026.11.22-beta.2/claudebar-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5ea3552cc687447777988b17ef0bb7abf1b417df2ea8377c05721dd4409eee6e"
+      url "https://github.com/micschr0/claudebar/releases/download/2026.11.29-beta.1/claudebar-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0839100ef7d2657bdf5f046731adbca39cc07a6ada03735087af7bd11fb52d0e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/micschr0/claudebar/releases/download/2026.11.22-beta.2/claudebar-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8d0978276ce053b108734859600ec9bb5b8368618c060a803d1e780343fc3a3d"
+      url "https://github.com/micschr0/claudebar/releases/download/2026.11.29-beta.1/claudebar-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "994babb8973ce4ff3c56813af0cb75d2770f664ed504bd7127c214f102d42eda"
     end
   end
   license "MIT"
