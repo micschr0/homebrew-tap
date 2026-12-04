@@ -1,25 +1,25 @@
 class Claudebar < Formula
   desc "Powerline-style statusline for Claude Code, with TUI configurator and themes"
   homepage "https://micschr0.github.io/claudebar"
-  version "2026.8.27"
+  version "2026.12.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/micschr0/claudebar/releases/download/2026.8.27/claudebar-aarch64-apple-darwin.tar.gz"
-      sha256 "cda21dc6a48019533893b54fe4e0b8e2217e12041ad3a981ba44901478fcf567"
+      url "https://github.com/micschr0/claudebar/releases/download/2026.12.4/claudebar-aarch64-apple-darwin.tar.gz"
+      sha256 "61030e5c8192ea5d4cf806a6189dc366f8d0e56f9093129f94b364d148e94518"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/micschr0/claudebar/releases/download/2026.8.27/claudebar-x86_64-apple-darwin.tar.gz"
-      sha256 "6b11924f26a89e7ea4513108241105155eaf8fd586a99c737a07e0a7f63eca47"
+      url "https://github.com/micschr0/claudebar/releases/download/2026.12.4/claudebar-x86_64-apple-darwin.tar.gz"
+      sha256 "e9ab6371d401b5637cea08634625230ad1bbb77e314bbf7b7c092ac19df4a3ba"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/micschr0/claudebar/releases/download/2026.8.27/claudebar-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6743f2feaf605726236ce92507cc21c502d0c1fa26ee6d53e3f727624a7b5b70"
+      url "https://github.com/micschr0/claudebar/releases/download/2026.12.4/claudebar-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "86a208f8106b2a41ec47de04f4e6e7a76d62d837fc46dc1ad74613ada972c5d2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/micschr0/claudebar/releases/download/2026.8.27/claudebar-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b71858d4ea935b36000ce272f11281197a53ba5df368e7f263df38942b85d6f7"
+      url "https://github.com/micschr0/claudebar/releases/download/2026.12.4/claudebar-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a2ab1c949f7a758014107edd0b3963e7c25406e642847635949c65a3312e7ce2"
     end
   end
   license "MIT"
